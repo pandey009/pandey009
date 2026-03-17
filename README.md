@@ -16,6 +16,8 @@
 - 🤝 I’m looking to collaborate on **Open Source Python Projects & Data Tools**
 - 💬 Ask me about **Python, SQL, Power BI, and clean code**
 - 📫 How to reach me: **psatyakumar020@gmail.com**
+- 🔗 LinkedIn: [Satyam Pandey](https://www.linkedin.com/feed/) — *Note: You may want to update this link to your [public profile](https://www.linkedin.com/public-profile/settings)*
+
 
 ---
 
